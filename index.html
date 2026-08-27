@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ariel Gonzalez, MA, LPC / LPCC | Polaris Partners Counseling & Consulting</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sage: {
+                            50: '#f4f7f4',
+                            100: '#e3eae3',
+                            200: '#c8d7c8',
+                            600: '#688268',
+                            700: '#526852',
+                            800: '#415241',
+                            900: '#354335',
+                        },
+                        sand: {
+                            50: '#fbf9f6',
+                            100: '#f4efe8',
+                            200: '#e8ded0',
+                        },
+                        charcoal: '#2d3330',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #2d3330;
+            background-color: #fbf9f6;
+        }
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-sand-50 text-charcoal antialiased selection:bg-sage-200 selection:text-sage-900">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-sage-800 text-sand-50 text-xs sm:text-sm py-2 px-4 text-center tracking-wide font-light">
+        <span>Polaris Partners Counseling & Consulting • Denver, Colorado</span>
+        <span class="mx-2 hidden sm:inline">|</span>
+        <a href="tel:9704239076" class="underline hover:text-sage-200 transition font-medium"><i class="fa-solid fa-phone mr-1"></i> (970) 423-9076</a>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-sand-50/90 backdrop-blur-md border-b border-sand-200 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo / Name -->
+            <a href="#" class="flex flex-col">
+                <span class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-sage-900">Ariel Gonzalez</span>
+                <span class="text-xs uppercase tracking-widest text-sage-700 font-medium">MA, LPC / LPCC • Counselor</span>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide">
+                <a href="#about" class="hover:text-sage-700 transition">About Ariel</a>
+                <a href="#services" class="hover:text-sage-700 transition">Services & Specialties</a>
+                <a href="#approach" class="hover:text-sage-700 transition">My Approach</a>
+                <a href="#faq" class="hover:text-sage-700 transition">FAQ</a>
+                <a href="#contact" class="bg-sage-700 text-sand-50 px-5 py-2.5 rounded-full hover:bg-sage-800 transition shadow-sm font-normal">Schedule Consultation</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-sage-900 focus:outline-none p-2 rounded-lg hover:bg-sage-100 transition">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-sand-100 border-b border-sand-200 px-6 py-6 space-y-4 shadow-lg transition-all">
+            <a href="#about" class="block text-base font-medium text-sage-900 hover:text-sage-700">About Ariel</a>
+            <a href="#services" class="block text-base font-medium text-sage-900 hover:text-sage-700">Services & Specialties</a>
+            <a href="#approach" class="block text-base font-medium text-sage-900 hover:text-sage-700">My Approach</a>
+            <a href="#faq" class="block text-base font-medium text-sage-900 hover:text-sage-700">FAQ</a>
+            <div class="pt-2">
+                <a href="#contact" class="block text-center bg-sage-700 text-sand-50 py-3 rounded-full hover:bg-sage-800 transition font-medium">Schedule Consultation</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden py-16 lg:py-24 bg-gradient-to-b from-sand-100 to-sand-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-sage-100 text-sage-800 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium tracking-wide">
+                        <i class="fa-solid fa-seedling text-sage-600"></i>
+                        <span>Polaris Partners Counseling & Consulting</span>
+                    </div>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-sage-900 leading-tight">
+                        Compassionate Guidance for Your Healing Journey
+                    </h1>
+                    <p class="text-lg sm:text-xl text-charcoal/80 font-light leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Hi, I’m <strong class="font-medium text-sage-900">Ariel Gonzalez, MA, LPC / LPCC</strong>. I provide a warm, non-judgmental space in Denver, Colorado to help you navigate life's challenges, heal from past wounds, and rediscover inner clarity.
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#contact" class="bg-sage-700 text-sand-50 px-8 py-3.5 rounded-full hover:bg-sage-800 transition shadow-md font-medium text-center">
+                            Book a Free Consultation
+                        </a>
+                        <a href="tel:9704239076" class="border-2 border-sage-700 text-sage-800 px-8 py-3.5 rounded-full hover:bg-sage-100 transition font-medium text-center flex items-center justify-center space-x-2">
+                            <i class="fa-solid fa-phone text-sage-700"></i>
+                            <span>(970) 423-9076</span>
+                        </a>
+                    </div>
+                    <p class="text-xs text-sage-700 italic pt-2">
+                        * Telehealth and in-person sessions available across Denver, CO.
+                    </p>
+                </div>
+                <!-- Image / Card Showcase -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md">
+                        <!-- Decorative backdrop element -->
+                        <div class="absolute -inset-4 bg-sage-200/50 rounded-3xl transform -rotate-3 -z-10"></div>
+                        <div class="bg-white p-8 rounded-3xl shadow-xl border border-sand-200 space-y-6 text-center">
+                            <!-- Ariel Portrait Avatar -->
+                            <div class="relative w-36 h-36 mx-auto rounded-full overflow-hidden border-4 border-sage-100 shadow-lg bg-sage-50">
+                                <img 
+                                    src="https://raw.githubusercontent.com/CreativeTugsDotCom/kk/refs/heads/main/363364872_10161246753138417_6325998977330166508_n.jpg" 
+                                    alt="Ariel Gonzalez, MA, LPC / LPCC" 
+                                    class="w-full h-full object-cover object-top"
+                                    onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                                />
+                                <div class="hidden w-full h-full flex items-center justify-center bg-sage-100 text-sage-800 font-serif font-bold text-3xl">
+                                    AG
+                                </div>
+                            </div>
+                            <div class="space-y-2">
+                                <h3 class="font-serif text-2xl font-bold text-sage-900">Ariel Gonzalez</h3>
+                                <p class="text-sm text-sage-700 font-medium">MA, LPC / LPCC</p>
+                                <div class="w-12 h-0.5 bg-sage-200 mx-auto my-3"></div>
+                                <p class="text-sm text-charcoal/70 leading-relaxed">
+                                    Licensed Professional Counselor dedicated to empowering individuals toward authentic emotional well-being and relational health.
+                                </p>
+                            </div>
+                            <div class="pt-2 border-t border-sand-100 flex justify-around text-xs text-sage-800 font-medium">
+                                <span class="flex items-center"><i class="fa-solid fa-check text-sage-600 mr-1.5"></i> Trauma-Informed</span>
+                                <span class="flex items-center"><i class="fa-solid fa-check text-sage-600 mr-1.5"></i> Collaborative</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="relative rounded-2xl overflow-hidden shadow-xl border border-sand-200 bg-sage-100 group">
+                        <img 
+                            src="https://raw.githubusercontent.com/CreativeTugsDotCom/kk/refs/heads/main/363364872_10161246753138417_6325998977330166508_n.jpg" 
+                            alt="Ariel Gonzalez Portrait" 
+                            class="w-full h-[450px] object-cover object-top transition duration-500 group-hover:scale-105"
+                            onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                        />
+                        <!-- Fallback overlay if image fails -->
+                        <div class="hidden h-[450px] p-8 text-center flex flex-col justify-center items-center space-y-4">
+                            <i class="fa-solid fa-spa text-6xl text-sage-600"></i>
+                            <p class="font-serif text-lg text-sage-900 italic">"Creating a safe harbor for your personal transformation."</p>
+                            <span class="text-xs uppercase tracking-widest text-sage-700 font-semibold">— Ariel Gonzalez</span>
+                        </div>
+                        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-sage-900/80 via-sage-900/40 to-transparent p-6 text-white">
+                            <h4 class="font-serif text-xl font-semibold">Ariel Gonzalez</h4>
+                            <p class="text-xs text-sand-100/90 tracking-wide font-light">MA, LPC / LPCC • Denver, Colorado</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-block text-xs uppercase tracking-widest font-semibold text-sage-700 bg-sage-100 px-3 py-1 rounded-md">
+                        Meet Your Therapist
+                    </div>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-sage-900 leading-tight">
+                        Dedicated to Walking Alongside You in Your Growth
+                    </h2>
+                    <p class="text-charcoal/80 leading-relaxed text-base sm:text-lg">
+                        Navigating life's transitions and emotional weights can feel overwhelming when you try to carry them alone. As a Licensed Professional Counselor (LPC / LPCC) practicing with <strong class="text-sage-900 font-medium">Polaris Partners Counseling & Consulting</strong> in Denver, my goal is to provide a grounded, compassionate, and deeply collaborative therapeutic alliance.
+                    </p>
+                    <p class="text-charcoal/80 leading-relaxed text-base">
+                        Whether you are grappling with anxiety, stress from life changes, relationship hurdles, or healing from past trauma, I tailor my approach to honor your unique lived experience. Therapy isn't about fixing something "broken"—it's about rediscovering your inner resilience and cultivating a life that feels aligned with your values.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                        <div class="flex items-start space-x-3 bg-sand-50 p-4 rounded-xl border border-sand-200">
+                            <i class="fa-solid fa-heart-pulse text-sage-700 text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-sage-900 text-sm">Empathetic Space</h4>
+                                <p class="text-xs text-charcoal/70 mt-1">A secure, confidential, and validating environment.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-sand-50 p-4 rounded-xl border border-sand-200">
+                            <i class="fa-solid fa-compass text-sage-700 text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-sage-900 text-sm">Actionable Insight</h4>
+                                <p class="text-xs text-charcoal/70 mt-1">Practical tools blended with deep emotional exploration.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Specialties Section -->
+    <section id="services" class="py-20 bg-sand-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-xs uppercase tracking-widest font-semibold text-sage-700 bg-sand-200 px-3 py-1 rounded-md">Areas of Focus</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-sage-900">How I Can Support You</h2>
+                <p class="text-charcoal/70 text-base sm:text-lg">
+                    Every individual's path is distinct. I offer specialized counseling tailored to address a variety of mental health and wellness needs.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-sand-200 hover:shadow-md transition space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-sage-100 text-sage-700 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-sage-900">Anxiety & Stress Management</h3>
+                    <p class="text-sm text-charcoal/70 leading-relaxed">
+                        Learn to quiet racing thoughts, manage chronic stress, regulate your nervous system, and reclaim daily peace of mind.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-sand-200 hover:shadow-md transition space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-sage-100 text-sage-700 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-shield-heart"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-sage-900">Trauma & PTSD Recovery</h3>
+                    <p class="text-sm text-charcoal/70 leading-relaxed">
+                        Gently process difficult past experiences, release emotional burdens, and heal deep-rooted wounds in a safe, paced environment.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-sand-200 hover:shadow-md transition space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-sage-100 text-sage-700 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-people-arrows"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-sage-900">Life Transitions & Identity</h3>
+                    <p class="text-sm text-charcoal/70 leading-relaxed">
+                        Navigate career shifts, relationship changes, burnout, or major identity milestones with confidence and self-compassion.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-sand-200 hover:shadow-md transition space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-sage-100 text-sage-700 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-handshake-angle"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-sage-900">Relationship Counseling</h3>
+                    <p class="text-sm text-charcoal/70 leading-relaxed">
+                        Enhance communication, rebuild trust, resolve recurring conflict, and foster deeper emotional connection with loved ones.
+                    </p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-sand-200 hover:shadow-md transition space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-sage-100 text-sage-700 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-sage-900">Self-Esteem & Personal Growth</h3>
+                    <p class="text-sm text-charcoal/70 leading-relaxed">
+                        Overcome imposter syndrome, dismantle harsh self-criticism, and build a strong, authentic sense of self-worth.
+                    </p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-sand-200 hover:shadow-md transition space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-sage-100 text-sage-700 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-laptop-medical"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-sage-900">Telehealth & In-Person</h3>
+                    <p class="text-sm text-charcoal/70 leading-relaxed">
+                        Flexible session formats tailored to your schedule, accessible anywhere across Colorado via secure video or in person in Denver.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Therapeutic Approach Section -->
+    <section id="approach" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-xs uppercase tracking-widest font-semibold text-sage-700 bg-sage-100 px-3 py-1 rounded-md">My Philosophy</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-sage-900 leading-tight">
+                        A Collaborative, Client-Centered Approach
+                    </h2>
+                    <p class="text-charcoal/80 leading-relaxed">
+                        I believe that you are the ultimate expert on your own life. My role is not to give you rigid answers, but to act as a trusted guide and partner helping you clear away the fog so you can see your own path clearly.
+                    </p>
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 rounded-full bg-sage-100 text-sage-800 flex items-center justify-center text-xs font-bold mt-1">1</div>
+                            <div>
+                                <h4 class="font-bold text-sage-900">Safety & Trust First</h4>
+                                <p class="text-sm text-charcoal/70 mt-0.5">True healing begins only when you feel completely seen, heard, and safe without judgment.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 rounded-full bg-sage-100 text-sage-800 flex items-center justify-center text-xs font-bold mt-1">2</div>
+                            <div>
+                                <h4 class="font-bold text-sage-900">Integrative & Evidence-Based</h4>
+                                <p class="text-sm text-charcoal/70 mt-0.5">Drawing from cognitive-behavioral, mindfulness, and trauma-informed modalities tailored to your goals.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 rounded-full bg-sage-100 text-sage-800 flex items-center justify-center text-xs font-bold mt-1">3</div>
+                            <div>
+                                <h4 class="font-bold text-sage-900">Holistic Wellness</h4>
+                                <p class="text-sm text-charcoal/70 mt-0.5">Considering mind, body, and environment to foster sustainable, long-term personal transformation.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-6">
+                    <div class="bg-sand-50 p-8 sm:p-10 rounded-3xl border border-sand-200 shadow-sm space-y-6">
+                        <h3 class="font-serif text-2xl font-bold text-sage-900">Polaris Partners Counseling & Consulting</h3>
+                        <p class="text-charcoal/80 text-sm leading-relaxed">
+                            Working within Polaris Partners allows me to collaborate with esteemed practitioners while maintaining personalized, dedicated care for every client who walks through our doors or logs into session.
+                        </p>
+                        <div class="pt-4 border-t border-sand-200 space-y-3">
+                            <div class="flex items-center text-sm text-charcoal/80">
+                                <i class="fa-solid fa-location-dot text-sage-700 w-6"></i>
+                                <span>Denver, Colorado (and online across CO)</span>
+                            </div>
+                            <div class="flex items-center text-sm text-charcoal/80">
+                                <i class="fa-solid fa-phone text-sage-700 w-6"></i>
+                                <a href="tel:9704239076" class="hover:underline font-medium text-sage-900">(970) 423-9076</a>
+                            </div>
+                            <div class="flex items-center text-sm text-charcoal/80">
+                                <i class="fa-solid fa-envelope text-sage-700 w-6"></i>
+                                <span>contact@polarispartnerscounseling.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-sand-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-4 mb-16">
+                <span class="text-xs uppercase tracking-widest font-semibold text-sage-700 bg-sand-200 px-3 py-1 rounded-md">Common Questions</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-sage-900">Frequently Asked Questions</h2>
+                <p class="text-charcoal/70 text-base">
+                    Find answers to common inquiries about getting started with therapy.
+                </p>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="bg-white rounded-xl border border-sand-200 overflow-hidden shadow-sm">
+                    <button class="faq-toggle w-full px-6 py-4 text-left font-serif text-lg font-bold text-sage-900 flex justify-between items-center focus:outline-none">
+                        <span>What can I expect in the first session?</span>
+                        <i class="fa-solid fa-chevron-down text-sage-600 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 text-sm text-charcoal/80 leading-relaxed border-t border-sand-100 pt-4">
+                        Our first session is an opportunity for us to get acquainted. We will discuss what brings you to therapy, your current goals, and any relevant background information. It's also your chance to ask questions and ensure we are a good fit for working together.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-white rounded-xl border border-sand-200 overflow-hidden shadow-sm">
+                    <button class="faq-toggle w-full px-6 py-4 text-left font-serif text-lg font-bold text-sage-900 flex justify-between items-center focus:outline-none">
+                        <span>Do you offer telehealth or in-person sessions?</span>
+                        <i class="fa-solid fa-chevron-down text-sage-600 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 text-sm text-charcoal/80 leading-relaxed border-t border-sand-100 pt-4">
+                        I offer both secure telehealth sessions for clients anywhere in Colorado, as well as in-person sessions in Denver. We can choose the format that best fits your lifestyle and comfort level.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-white rounded-xl border border-sand-200 overflow-hidden shadow-sm">
+                    <button class="faq-toggle w-full px-6 py-4 text-left font-serif text-lg font-bold text-sage-900 flex justify-between items-center focus:outline-none">
+                        <span>What are your credentials and license details?</span>
+                        <i class="fa-solid fa-chevron-down text-sage-600 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 text-sm text-charcoal/80 leading-relaxed border-t border-sand-100 pt-4">
+                        I am Ariel Gonzalez, holding a Master's degree (MA) and licensed as a Licensed Professional Counselor (LPC / LPCC) in the state of Colorado. I practice through Polaris Partners Counseling & Consulting.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-white rounded-xl border border-sand-200 overflow-hidden shadow-sm">
+                    <button class="faq-toggle w-full px-6 py-4 text-left font-serif text-lg font-bold text-sage-900 flex justify-between items-center focus:outline-none">
+                        <span>How do I schedule a consultation?</span>
+                        <i class="fa-solid fa-chevron-down text-sage-600 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 text-sm text-charcoal/80 leading-relaxed border-t border-sand-100 pt-4">
+                        You can easily reach out by filling out the contact form below or calling directly at (970) 423-9076 to set up an initial consultation call.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Info Column -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs uppercase tracking-widest font-semibold text-sage-700 bg-sage-100 px-3 py-1 rounded-md">Get In Touch</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-sage-900 leading-tight">
+                        Take the First Step Today
+                    </h2>
+                    <p class="text-charcoal/80 leading-relaxed">
+                        Reaching out for support takes courage. Whether you have questions or are ready to schedule your first consultation call, I invite you to connect with me.
+                    </p>
+
+                    <div class="space-y-4 pt-4">
+                        <div class="flex items-center space-x-4 p-4 bg-sand-50 rounded-xl border border-sand-200">
+                            <div class="w-12 h-12 rounded-full bg-sage-100 text-sage-800 flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-charcoal/60 uppercase tracking-wide block">Direct Phone</span>
+                                <a href="tel:9704239076" class="font-bold text-sage-900 text-base hover:underline">(970) 423-9076</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-4 p-4 bg-sand-50 rounded-xl border border-sand-200">
+                            <div class="w-12 h-12 rounded-full bg-sage-100 text-sage-800 flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-charcoal/60 uppercase tracking-wide block">Location</span>
+                                <span class="font-bold text-sage-900 text-base">Denver, Colorado</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-4 p-4 bg-sand-50 rounded-xl border border-sand-200">
+                            <div class="w-12 h-12 rounded-full bg-sage-100 text-sage-800 flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-building-shield"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-charcoal/60 uppercase tracking-wide block">Practice</span>
+                                <span class="font-bold text-sage-900 text-base">Polaris Partners Counseling & Consulting</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Column -->
+                <div class="lg:col-span-7">
+                    <div class="bg-sand-50 p-8 sm:p-10 rounded-3xl border border-sand-200 shadow-sm">
+                        <h3 class="font-serif text-2xl font-bold text-sage-900 mb-2">Send a Confidential Message</h3>
+                        <p class="text-xs sm:text-sm text-charcoal/70 mb-6">
+                            Fill out the form below and Ariel will get back to you promptly to discuss your inquiry.
+                        </p>
+
+                        <!-- Success Message Box (Hidden by default) -->
+                        <div id="form-success" class="hidden mb-6 p-4 bg-sage-100 border border-sage-200 rounded-xl text-sage-900 text-sm font-medium flex items-center space-x-3">
+                            <i class="fa-solid fa-circle-check text-sage-700 text-xl"></i>
+                            <span>Thank you! Your message has been sent successfully. Ariel will be in touch soon.</span>
+                        </div>
+
+                        <form id="consultation-form" class="space-y-4" onsubmit="handleFormSubmit(event)">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs uppercase tracking-wider font-semibold text-sage-900 mb-1">Full Name *</label>
+                                    <input type="text" required class="w-full px-4 py-3 bg-white border border-sand-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-sage-600 text-sm" placeholder="Your name">
+                                </div>
+                                <div>
+                                    <label class="block text-xs uppercase tracking-wider font-semibold text-sage-900 mb-1">Phone Number *</label>
+                                    <input type="tel" required class="w-full px-4 py-3 bg-white border border-sand-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-sage-600 text-sm" placeholder="(970) 000-0000">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider font-semibold text-sage-900 mb-1">Email Address *</label>
+                                <input type="email" required class="w-full px-4 py-3 bg-white border border-sand-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-sage-600 text-sm" placeholder="your.email@example.com">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider font-semibold text-sage-900 mb-1">Preferred Format</label>
+                                <select class="w-full px-4 py-3 bg-white border border-sand-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-sage-600 text-sm">
+                                    <option>Telehealth (Online across Colorado)</option>
+                                    <option>In-Person (Denver Office)</option>
+                                    <option>Either / Not Sure Yet</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider font-semibold text-sage-900 mb-1">How can Ariel help you? *</label>
+                                <textarea rows="4" required class="w-full px-4 py-3 bg-white border border-sand-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-sage-600 text-sm" placeholder="Briefly share what you'd like to work on..."></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-sage-700 text-sand-50 py-4 rounded-xl hover:bg-sage-800 transition font-medium shadow-md">
+                                Send Confidential Inquiry
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-sage-900 text-sand-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div class="space-y-4">
+                    <h3 class="font-serif text-xl font-bold">Ariel Gonzalez</h3>
+                    <p class="text-xs uppercase tracking-wider text-sage-200">MA, LPC / LPCC</p>
+                    <p class="text-sm text-sand-100/70 leading-relaxed">
+                        Licensed Professional Counselor providing compassionate, trauma-informed therapy through Polaris Partners Counseling & Consulting in Denver, CO.
+                    </p>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="font-serif text-lg font-bold">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-sand-100/70">
+                        <li><a href="#about" class="hover:text-sand-50 transition">About Ariel</a></li>
+                        <li><a href="#services" class="hover:text-sand-50 transition">Services & Specialties</a></li>
+                        <li><a href="#approach" class="hover:text-sand-50 transition">My Approach</a></li>
+                        <li><a href="#faq" class="hover:text-sand-50 transition">FAQ</a></li>
+                        <li><a href="#contact" class="hover:text-sand-50 transition">Contact & Booking</a></li>
+                    </ul>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="font-serif text-lg font-bold">Contact Details</h4>
+                    <p class="text-sm text-sand-100/70">
+                        <strong>Polaris Partners Counseling & Consulting</strong><br>
+                        Denver, Colorado
+                    </p>
+                    <p class="text-sm text-sand-100/70">
+                        Phone: <a href="tel:9704239076" class="underline hover:text-sand-50">(970) 423-9076</a>
+                    </p>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="font-serif text-lg font-bold">Crisis Support Notice</h4>
+                    <p class="text-xs text-sand-100/70 leading-relaxed">
+                        If you are experiencing a mental health emergency or crisis, please dial <strong>988</strong> for the Suicide & Crisis Lifeline or call <strong>911</strong> immediately.
+                    </p>
+                </div>
+            </div>
+            <div class="border-t border-sage-800 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-sand-100/60">
+                <p>&copy; 2026 Ariel Gonzalez, MA, LPC / LPCC. All rights reserved.</p>
+                <p class="mt-4 sm:mt-0">Polaris Partners Counseling & Consulting • Denver, CO</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // FAQ Accordions
+        document.querySelectorAll('.faq-toggle').forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                // Toggle current
+                content.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+            });
+        });
+
+        // Form Submission Handler
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const successBox = document.getElementById('form-success');
+            const form = document.getElementById('consultation-form');
+            
+            successBox.classList.remove('hidden');
+            form.reset();
+            
+            successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+    </script>
+</body>
+</html>
